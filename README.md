@@ -6,6 +6,67 @@ App web, pensada para el teléfono, para ver el menú de las cafeterías UCA, ap
 
 **<https://nataliasosagui514-k.github.io/BuhoGondra/>** (GitHub Pages)
 
+## Capturas de pantalla
+
+El menú, los precios y los pedidos que se ven son **de ejemplo**.
+
+### En el teléfono
+
+**Menú y detalle**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="docs/capturas/movil-1-menu.png" width="240" alt="Menú de hoy con la categoría Económicos y el botón del chatbot"><br>Menú de hoy</td>
+    <td align="center" valign="top" width="33%"><img src="docs/capturas/movil-2-detalle.png" width="240" alt="Detalle del filete de pollo con precio y lo que incluye el combo"><br>Detalle del platillo</td>
+    <td align="center" valign="top" width="33%"><img src="docs/capturas/movil-2-detalle-2.png" width="240" alt="Pantalla Personaliza tu plato con las opciones de acompañamientos"><br>Acompañamientos</td>
+  </tr>
+</table>
+
+**Apartar un platillo**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="docs/capturas/movil-2-detalle-3.png" width="240" alt="Pantalla Apartar pedido para elegir la hora y la cafetería"><br>Hora y cafetería</td>
+    <td align="center" valign="top" width="33%"><img src="docs/capturas/movil-2-detalle-4.png" width="240" alt="Ventana Revisa tu pedido con el total y el botón Confirmar pedido"><br>Revisión del pedido</td>
+    <td align="center" valign="top" width="33%"><img src="docs/capturas/movil-2-detalle-5.png" width="240" alt="Aviso de pedido apartado con el botón Ver mi ticket"><br>Pedido apartado</td>
+  </tr>
+</table>
+
+**Ticket y puntos**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/capturas/movil-3-ticket.png" width="240" alt="Ticket con el resumen del pedido, el pago en caja y el PIN"><br>Ticket con PIN</td>
+    <td align="center" valign="top" width="50%"><img src="docs/capturas/movil-4-puntos.png" width="240" alt="Pantalla Puntos con el avance y los premios bloqueados"><br>Puntos y premios</td>
+  </tr>
+</table>
+
+### En la computadora
+
+En una pantalla grande, la app se muestra centrada, con el ancho de un teléfono.
+
+**Menú de hoy por categoría**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/capturas/escritorio-1-menu.png" width="420" alt="Menú en la computadora, categoría Económicos"><br>Económicos</td>
+    <td align="center" valign="top" width="50%"><img src="docs/capturas/escritorio-1-menu-2.png" width="420" alt="Menú en la computadora, categoría Platos fuertes"><br>Platos fuertes</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/capturas/escritorio-1-menu-3.png" width="420" alt="Menú en la computadora, categoría Complementos"><br>Complementos</td>
+    <td align="center" valign="top"><img src="docs/capturas/escritorio-1-menu-4.png" width="420" alt="Menú en la computadora, categoría Típicos"><br>Típicos</td>
+  </tr>
+</table>
+
+**Chat de Búhi: cambiar de cafetería**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/capturas/escritorio-2-chatbot.png" width="420" alt="Chat de Búhi al elegir un pedido y una cafetería nueva"><br>Elegir el pedido y la cafetería</td>
+    <td align="center" valign="top" width="50%"><img src="docs/capturas/escritorio-2-chatbot-2.png" width="420" alt="Chat de Búhi después de confirmar el cambio, con el botón Volver al inicio"><br>Cambio terminado</td>
+  </tr>
+</table>
+
 ## Cómo ver la app en el navegador
 
 No hay que instalar nada.
@@ -133,6 +194,7 @@ BuhoGondra/
 ├── img/            Imágenes de la interfaz: búhos, logos, íconos y acompañamientos
 │   └── platillos/  Fotos de los platillos
 ├── docs/           Documentación del proyecto
+│   └── capturas/   Capturas de pantalla que usa este README
 └── README.md       Este archivo
 ```
 
