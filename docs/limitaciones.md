@@ -35,11 +35,14 @@ Los textos de **Centro de ayuda**, **Términos** y **Puntos** deben revisarse co
 | Si la cafetería no puede preparar el pedido, lo cancelará y avisará. | La función de avisos de la cafetería cuando cancela un pedido no existe. |
 | La entrega y los cambios de hora son entre 12:00 y 2:00 p. m. | Eso vale para el almuerzo. Los típicos van de 2:00 a 5:30 p. m. |
 | Para cancelar, se toca la burbuja de Búhi y se elige «Cancelar mi pedido». | El botón se llama **ChatBot** y aparece solo con un pedido activo. |
-| Se puede apartar de lunes a viernes. | Solo funciona en las fechas que tienen menú. |
+| Se puede apartar de lunes a viernes. | El menú de ejemplo existe de lunes a viernes de cada semana, aunque sea asueto. |
 
 ## Menú y fechas
 
-- **Datos de la fecha:** el menú solo tiene los días **23 al 27 de noviembre de 2026**. **La demostración se hace con el viernes 27.** Después de esa semana no se puede apartar sin agregar datos nuevos (o cambiar la fecha del dispositivo para una demostración).
+- **El menú es de ejemplo.** Reproduce el menú de la semana del 23 al 27 de noviembre, pero **usa las fechas de la semana actual**, de lunes a viernes (`obtenerFechasDeLaSemana`, en `js/menu.js`). **Debe confirmarse con Funda Gondra antes de usarse en una cafetería real.**
+- El mismo menú se repite cada semana. La app no conoce asuetos ni vacaciones, así que de lunes a viernes siempre ofrece menú.
+- Las fechas se calculan al abrir la app: si queda abierta de una semana a otra, hay que recargarla.
+- En un pedido de una semana anterior, los datos del platillo (como el nombre) se toman del menú de ejemplo actual. Si el menú cambiara, habría que guardar esos datos con el pedido.
 - Las opiniones iniciales de croissant, croquetas y pupusas son **de ejemplo**, no de personas reales. También afectan su calificación promedio.
 - Las imágenes de los premios son provisionales.
 
@@ -61,7 +64,7 @@ El código tiene comentarios `TODO`: textos o comportamientos que Figma no defin
 | Tema | Estado actual |
 |---|---|
 | **Yuca frita o sancochada** | No se puede elegir una de las dos. |
-| **Fines de semana** | Se muestra el viernes 27 (último día con datos), solo para ver. El diseño pide mostrar el lunes siguiente. |
+| **Fines de semana** | Se muestra el viernes de la semana que termina, solo para ver. El diseño pide mostrar el lunes siguiente. |
 | **Ayuda sobre pedidos no recogidos** | El texto promete que no suman puntos, pero la app no puede saberlo. |
 | Límite de las 11:00 para cancelar o cambiar de cafetería | Funciona así; está por confirmar. |
 | Correos UCA con otro formato | La cuenta queda sin tipo; falta definir cómo verificar a docentes y empleados. |

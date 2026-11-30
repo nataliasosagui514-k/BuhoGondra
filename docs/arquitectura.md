@@ -9,12 +9,12 @@ BúhoGondra es **una sola página HTML** (`index.html`) que cambia de pantalla s
 Son scripts normales, no módulos: comparten el mismo espacio global, así que una función de un archivo se puede usar en otro. `index.html` los carga en este orden:
 
 ```text
-componentes → datos → almacenamiento → cuenta → menu → pedido → puntos →
+componentes → menu → datos → almacenamiento → cuenta → pedido → puntos →
 notificaciones → chatbot → vista-menu → vista-comentarios → vista-pedido →
 vista-puntos → vista-cuenta → vista-mas → vista-chatbot → app
 ```
 
-`app.js` va al final porque su tabla de rutas usa lo que definen los anteriores.
+`menu.js` va antes que `datos.js` porque calcula las fechas con las que se arma el menú. `app.js` va al final porque su tabla de rutas usa lo que definen los anteriores.
 
 ## Cómo se conectan
 
@@ -54,10 +54,10 @@ Una excepción: `js/cuenta.js` borra la sesión usando `localStorage` directamen
 | Archivo | Qué hace |
 |---|---|
 | `app.js` | Navegación por `#`, tabla de rutas y funciones comunes (`crearElemento`, `mostrarAviso`). |
-| `datos.js` | Datos fijos: menú del 23 al 27 de noviembre, rutas de las fotos, cafeterías, horarios, niveles de puntos y opiniones de ejemplo. |
+| `datos.js` | Datos fijos: menú de ejemplo de lunes a viernes (con fechas de la semana actual), rutas de las fotos, cafeterías, horarios, niveles de puntos y opiniones de ejemplo. |
 | `almacenamiento.js` | Lee y escribe pedidos, premios, opiniones, reportes, avisos leídos y el pedido que se está armando. |
 | `cuenta.js` | Tipo de correo, hash de contraseñas, cuentas, sesión y códigos de verificación. |
-| `menu.js` | Busca el menú de un día y un platillo. |
+| `menu.js` | Calcula la fecha de hoy y las de la semana; busca el menú de un día y un platillo. |
 | `pedido.js` | Cálculos del pedido: total, descuento, PIN, número, horarios (incluido `?hora=`) y líneas. |
 | `puntos.js` | Calcula puntos, niveles y premios; canjea premios. |
 | `notificaciones.js` | Arma los avisos a partir de los pedidos y premios. |

@@ -63,12 +63,6 @@ function formatearRango({ desde, hasta }, union = " a ", corta = false) {
   return `${texto(inicio)}${periodoInicio}${union}${texto(fin)} ${fin.periodo}`;
 }
 
-// Fecha del teléfono en formato "AAAA-MM-DD" (sin convertir a otra zona horaria).
-function obtenerFechaDeHoy(hoy = new Date()) {
-  const dos = (numero) => String(numero).padStart(2, "0");
-  return `${hoy.getFullYear()}-${dos(hoy.getMonth() + 1)}-${dos(hoy.getDate())}`;
-}
-
 // "Viernes 27 de noviembre"
 function formatearFechaLarga(fecha) {
   const dia = fecha.toLocaleDateString("es", { weekday: "long" });

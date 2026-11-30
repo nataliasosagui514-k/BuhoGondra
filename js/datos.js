@@ -260,11 +260,15 @@ function crearDia(nombre, fecha, platillosPorCategoria) {
   return { nombre, fecha, categorias };
 }
 
-/* TODO: en sábado y domingo la app abre el último día con menú de MENU_SEMANA (viernes 27).
-   Figma (nota 1176:7472) pide el lunes siguiente: cambiar cuando haya datos de la semana
-   siguiente. */
+// Fechas de lunes a viernes de la semana actual (obtenerFechasDeLaSemana, en js/menu.js)
+const FECHAS_DE_LA_SEMANA = obtenerFechasDeLaSemana(new Date());
+
+/* Menú de ejemplo. Reproduce el menú de la semana del 23 al 27 de noviembre con fechas de
+   la semana actual. Reemplazar con el menú real que publique Funda Gondra. */
+/* TODO: en sábado y domingo la app abre el viernes de la semana que termina. Figma (nota
+   1176:7472) pide el lunes siguiente: cambiar cuando haya un menú real de esa semana. */
 const MENU_SEMANA = {
-  lunes: crearDia("Lunes", "2026-11-23", {
+  lunes: crearDia("Lunes", FECHAS_DE_LA_SEMANA[0], {
     economicos: [
       croissant,
       economico("croquetas-de-pollo", "Croquetas de pollo", 2.75, {
@@ -289,7 +293,7 @@ const MENU_SEMANA = {
     ],
   }),
 
-  martes: crearDia("Martes", "2026-11-24", {
+  martes: crearDia("Martes", FECHAS_DE_LA_SEMANA[1], {
     economicos: [
       economico("hamburguesa-de-res-y-pollo", "Hamburguesa de res y pollo", 2.75, {
         incluye: "combo con papas y fresco pequeño",
@@ -322,7 +326,7 @@ const MENU_SEMANA = {
     ],
   }),
 
-  miercoles: crearDia("Miércoles", "2026-11-25", {
+  miercoles: crearDia("Miércoles", FECHAS_DE_LA_SEMANA[2], {
     economicos: [
       croissant,
       economico("papa-con-huevo", "Papa con huevo", 2.75, { opciones: [SOLO_LA_PORCION] }),
@@ -350,7 +354,7 @@ const MENU_SEMANA = {
     ],
   }),
 
-  jueves: crearDia("Jueves", "2026-11-26", {
+  jueves: crearDia("Jueves", FECHAS_DE_LA_SEMANA[3], {
     economicos: [
       economico("quesadilla-mexicana", "Quesadilla mexicana", 2.75),
       economico("chilaquila", "Chilaquila", 2.75, { opciones: [SOLO_LA_PORCION] }),
@@ -372,7 +376,7 @@ const MENU_SEMANA = {
     ],
   }),
 
-  viernes: crearDia("Viernes", "2026-11-27", {
+  viernes: crearDia("Viernes", FECHAS_DE_LA_SEMANA[4], {
     economicos: [
       economico("club-sandwich", "Club sándwich", 2.75, {
         incluye: "papas y refresco pequeño",

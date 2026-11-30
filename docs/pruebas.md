@@ -4,7 +4,7 @@ Marca cada casilla cuando lo pruebes y veas el resultado esperado: cambia `[ ]` 
 
 ## Preparación
 
-- [ ] La fecha del dispositivo es un día entre el 23 y el 27 de noviembre de 2026.
+- [ ] Hoy es un día de lunes a viernes (en fin de semana no se puede apartar).
 - [ ] La app se abre con `?hora=10:00` antes del `#`.
 - [ ] La vista de dispositivo está en 393 px de ancho.
 - [ ] La consola del navegador (F12) está disponible.

@@ -6,7 +6,7 @@ Esta guía es para una persona que usa BúhoGondra por primera vez. Los textos e
 
 - Abre la app: <https://nataliasosagui514-k.github.io/BuhoGondra/>
 - Para apartar a cualquier hora en una demostración, usa <https://nataliasosagui514-k.github.io/BuhoGondra/?hora=10:00#/menu>
-- Solo hay menú del **23 al 27 de noviembre de 2026**. Para apartar, la fecha del dispositivo debe ser uno de esos días.
+- El menú es **de ejemplo** y usa las fechas de la semana actual. Solo se puede apartar de lunes a viernes.
 - Es una demostración: **no se envían correos** y los datos quedan solo en tu navegador. No uses una contraseña que uses en otro sitio.
 
 La barra de abajo tiene tres botones: **Menú**, **Puntos** (estrella) y **Más** (tres líneas).

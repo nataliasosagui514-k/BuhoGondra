@@ -95,7 +95,9 @@ function describirLinea(platillo, linea) {
 // almuerzo primero.
 function detallarLineas(lineas, fecha = obtenerFechaDeHoy()) {
   const articulos = lineas.flatMap((linea) => {
-    const platillo = obtenerPlatillo(linea.id, fecha);
+    // Un pedido de otra semana tiene una fecha que ya no está en el menú: en ese caso
+    // el platillo se busca en cualquier día
+    const platillo = buscarPlatilloEnSemana(linea.id, fecha)?.platillo;
     return platillo
       ? [{ linea, platillo, precio: obtenerPrecio(platillo, linea), cantidad: linea.cantidad }]
       : [];

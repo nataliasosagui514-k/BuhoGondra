@@ -19,7 +19,7 @@ Las tipografías vienen de Google Fonts: sin internet, la app se ve con otra let
 
 Al abrir la dirección sin nada después, aparece el Splash 4.5 segundos y luego "Inicia sesión" (o el menú, si ya hay sesión). Si la dirección trae una ruta, como `#/menu`, se entra directo.
 
-> **Importante sobre la fecha:** solo hay menú del **lunes 23 al viernes 27 de noviembre de 2026**. Para apartar, la fecha del dispositivo debe ser uno de esos cinco días. En sábado o domingo se muestra el menú del viernes 27, y entre semana en otras fechas aparece "Funda Gondra todavía no publica el menú de este día.". Para una demostración en otra fecha hay que cambiar temporalmente la fecha de la computadora.
+> **El menú es de ejemplo.** Reproduce el menú de la semana del 23 al 27 de noviembre, pero **usa las fechas de la semana actual**, de lunes a viernes. **Debe confirmarse con Funda Gondra antes de usarse en una cafetería real.** En sábado y domingo se ve el viernes de la semana que termina, solo para ver. Las fechas se calculan al abrir la app: si queda abierta de una semana a otra, hay que recargarla.
 
 ## Ruta de demostración: `?hora=10:00`
 
