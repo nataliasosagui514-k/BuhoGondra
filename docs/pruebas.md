@@ -2,6 +2,22 @@
 
 Marca cada casilla cuando lo pruebes y veas el resultado esperado: cambia `[ ]` por `[x]`. Si algo falla, no marques la casilla y anótalo al final.
 
+## Estado de los flujos
+
+El estado sale del código y de [Limitaciones](limitaciones.md). **No significa que las pruebas de esta lista ya se hayan pasado:** para eso están las casillas.
+
+- **Terminado:** funciona y no tiene limitaciones anotadas.
+- **Terminado con limitaciones:** el recorrido principal funciona en modo demostración, pero hay cosas que no hace o que faltan.
+- **Pendiente:** el recorrido principal todavía no se puede hacer.
+
+| Flujo | Estado | Qué incluye | Limitaciones |
+|---|---|---|---|
+| Registro e inicio de sesión | Terminado con limitaciones | Registro con correo UCA y código de demostración, elección de búho, aceptación de Términos, inicio y cierre de sesión, y recuperación de contraseña. | No envía correos ni comprueba que el correo sea de la persona. Las cuentas y el hash de la contraseña se guardan en el navegador, donde se pueden modificar. [Ver detalle](limitaciones.md#sin-servidor) |
+| Menú y apartar | Terminado con limitaciones | Menú de hoy y de la semana, detalle, comentarios, acompañamientos u opciones, hora, cafetería, revisión, descuento de docente o empleado y ticket con PIN. | La cafetería no recibe el pedido y la app no cobra ni valida el PIN. El menú es de ejemplo y no considera asuetos. No se puede elegir entre yuca frita o sancochada ni marcar platillos agotados. Las fotos están por confirmar. [Sin servidor](limitaciones.md#sin-servidor) · [Menú y fechas](limitaciones.md#menú-y-fechas) · [Fotos](limitaciones.md#fotos) |
+| Puntos | Terminado con limitaciones | Puntos por categoría, tres niveles, canje de premios con PIN, vencimiento y ayuda. | Suma al confirmar, no al recoger, y algunos textos dicen otra cosa. La app no sabe si el premio se entregó; el vencimiento depende de la fecha del dispositivo y las imágenes de premios son provisionales. [Pedidos, puntos y premios](limitaciones.md#pedidos-puntos-y-premios) · [Textos](limitaciones.md#textos-de-la-app-que-no-coinciden-con-el-código) |
+| Chatbot | Terminado con limitaciones | Elegir un pedido activo, cancelarlo, cambiar la hora y cambiar de cafetería. | La cafetería no se entera de los cambios. `?hora=` permite saltarse las reglas de horario y el límite de las 11:00 está por confirmar. Hay casos que el diseño no define, marcados como `TODO`. [Sin servidor](limitaciones.md#sin-servidor) · [Pendientes](limitaciones.md#pendientes-y-textos-marcados-como-todo) |
+| Más | Terminado con limitaciones | Perfil y configuración, eliminar cuenta, historial, notificaciones dentro de la app, cotizar eventos, sobre Funda Gondra y centro de ayuda. | Los reportes no llegan a Funda Gondra. Faltan avisos y estados como «No recogido» y «Cancelado por la cafetería». «Entregado» no está comprobado y algunos textos de ayuda no coinciden con el código. [Sin servidor](limitaciones.md#sin-servidor) · [Pedidos](limitaciones.md#pedidos-puntos-y-premios) · [Textos](limitaciones.md#textos-de-la-app-que-no-coinciden-con-el-código) |
+
 ## Preparación
 
 - [ ] Hoy es un día de lunes a viernes (en fin de semana no se puede apartar).
