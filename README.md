@@ -210,7 +210,7 @@ Desarrollo individual por **Natalia Sosa**.
 
 - [Registro e inicio de sesión](docs/pruebas.md#estado-de-los-flujos): terminado con limitaciones (no envía correos).
 - [Menú y apartar](docs/pruebas.md#estado-de-los-flujos): terminado con limitaciones (la cafetería no recibe pedidos).
-- [Puntos](docs/pruebas.md#estado-de-los-flujos): terminado con limitaciones (suma al confirmar, no al recoger).
+- [Puntos](docs/pruebas.md#estado-de-los-flujos): terminado con limitaciones (suma al apartar en esta demostración; la regla de negocio es sumar al recoger).
 - [Chatbot](docs/pruebas.md#estado-de-los-flujos): terminado con limitaciones (la cafetería no se entera de los cambios).
 - [Más](docs/pruebas.md#estado-de-los-flujos): terminado con limitaciones (los reportes no se envían y faltan avisos y estados).
 

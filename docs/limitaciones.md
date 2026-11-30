@@ -15,7 +15,7 @@ Esto es lo que el MVP **no** hace o todavía no está resuelto. Conviene decirlo
 ## Pedidos, puntos y premios
 
 - La app no cobra y no sabe si un pedido se pagó o se recogió. Los de días anteriores no cancelados aparecen como **Entregado**. Esto sigue una regla indicada para la cafetería: si no llega quien apartó, la comida se puede vender a otra persona.
-- **Los puntos se suman al confirmar el pedido**, aunque después no se recoja.
+- **En esta versión, los puntos se suman al apartar** (al confirmar el pedido), aunque después no se recoja. La regla correcta es sumarlos **al recoger**; está pendiente de la plataforma del personal (validar el PIN y marcar el pedido como recogido).
 - **La función de avisos de la cafetería cuando cancela un pedido no existe.**
 - **"Canjeado" no se usa:** la entrega del premio en caja ocurre fuera de la app. Un premio canjeado queda **Por recoger** hasta que vence.
 - **El vencimiento de los premios se calcula con la fecha del navegador.** Si se cambia la fecha del dispositivo, cambia el resultado.
@@ -36,6 +36,8 @@ Los textos de **Centro de ayuda**, **Términos** y **Puntos** deben revisarse co
 | La entrega y los cambios de hora son entre 12:00 y 2:00 p. m. | Eso vale para el almuerzo. Los típicos van de 2:00 a 5:30 p. m. |
 | Para cancelar, se toca la burbuja de Búhi y se elige «Cancelar mi pedido». | El botón se llama **ChatBot** y aparece solo con un pedido activo. |
 | Se puede apartar de lunes a viernes. | El menú de ejemplo existe de lunes a viernes de cada semana, aunque sea asueto. |
+
+> **Nota sobre los puntos:** la frase de la ayuda y de los Términos que dice que un pedido no recogido no suma puntos **se cumplirá cuando exista la validación de recogida**.
 
 ## Menú y fechas
 
